@@ -1,0 +1,545 @@
+/* General Styling */
+
+body {
+    background-color: #FCF0DF;
+    color: #60251F;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Ubuntu", sans-serif;
+}
+
+
+/* Navigation */
+
+.navbar {
+    background-color: #AA8073;
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: #FCF0DF;
+    font-weight: bold;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar-brand:hover {
+    color: #FFFFFF;
+}
+
+
+/* Homepage Hero */
+
+.home-hero {
+    background-image: url("../images/home-hero-1920.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #FCF0DF;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.home-hero h1 {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-size: 6rem;
+    line-height: 0.9;
+    color: #FFF0E1;
+}
+
+.home-hero p {
+    max-width: 350px;
+}
+
+
+/* Buttons */
+
+.home-hero .btn,
+.event-card .btn {
+    background-color: #60251F;
+    border-color: #60251F;
+    color: #FCF0DF;
+    font-weight: bold;
+}
+
+.home-hero .btn:hover,
+.event-card .btn:hover {
+    background-color: #AA8073;
+    border-color: #AA8073;
+    color: #FFFFFF;
+}
+
+
+/* Learn More Section */
+
+.learn-more {
+    background-color: #FCF0DF;
+    color: #60251F;
+}
+
+.learn-more h2 {
+    font-weight: 700;
+}
+
+.feature-icon {
+    width: 180px;
+    height: 180px;
+    background-color: #DCC1AC;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon img {
+    width: 55%;
+    height: auto;
+}
+
+.learn-more a {
+    color: #60251F;
+    text-decoration: none;
+}
+
+.learn-more a:hover {
+    text-decoration: underline;
+}
+
+.learn-more p {
+    max-width: 220px;
+    margin: 0 auto;
+}
+
+
+/* Upcoming Events Section */
+
+.events {
+    background-color: #DCC1AC;
+    color: #60251F;
+}
+
+.events h2 {
+    font-weight: 700;
+}
+
+.event-card {
+    background-color: #996565;
+    color: #FCF0DF;
+    border-radius: 20px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.event-card img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* Footer */
+
+.site-footer {
+    background-color: #AA8073;
+    color: #FCF0DF;
+}
+
+.site-footer a {
+    color: #FCF0DF;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Tablet Styling */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .home-hero {
+        background-image: url("../images/home-hero-960.webp");
+    }
+
+    .home-hero h1 {
+        font-size: 4rem;
+    }
+
+}
+
+
+/* Mobile Styling */
+
+@media (max-width: 767px) {
+
+    .home-hero {
+        min-height: 450px;
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ), url("../images/home-hero-480.webp");
+    }
+
+    .home-hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .home-hero p {
+        max-width: 250px;
+    }
+
+    .feature-icon {
+        width: 150px;
+        height: 150px;
+    }
+
+    .learn-more {
+        text-align: center;
+    }
+
+    .learn-more h2,
+    .events h2 {
+        font-size: 1.5rem;
+    }
+
+    .event-card {
+        text-align: center;
+    }
+
+}
+
+
+/* Small Mobile Screens */
+
+@media (max-width: 575px) {
+
+    .home-hero h1 {
+        font-size: 3rem;
+    }
+
+}
+
+
+/* Cats Page */
+
+.cats-hero {
+    background-image: url("../images/cats-hero-1920.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    color: #FCF0DF;
+    display: flex;
+    align-items: center;
+}
+
+.cats-hero h1 {
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+.cats-hero p {
+    max-width: 350px;
+}
+
+.our-cats {
+    background-color: #FCF0DF;
+    color: #60251F;
+}
+
+.adoption {
+    background-color: #DCC1AC;
+    color: #60251F;
+}
+
+.cat-card {
+    background-color: #996565;
+    color: #FCF0DF;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.cat-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cat-card h3 {
+    font-weight: 700;
+}
+
+.cat-card .btn {
+    background-color: #60251F;
+    border-color: #60251F;
+    color: #FCF0DF;
+}
+
+.cat-card .btn:hover {
+    background-color: #AA8073;
+    border-color: #AA8073;
+}
+
+
+/* Cats Page - Tablet */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .cats-hero {
+        background-image: url("../images/cats-hero-960.webp");
+    }
+
+    .cats-hero h1 {
+        font-size: 4rem;
+    }
+
+}
+
+
+/* Cats Page - Mobile */
+
+@media (max-width: 767px) {
+
+    .cats-hero {
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ), url("../images/cats-hero-480.webp");
+
+        min-height: 300px;
+    }
+
+    .cats-hero h1 {
+        font-size: 3rem;
+    }
+
+    .our-cats h2,
+    .adoption h2 {
+        font-size: 1.5rem;
+    }
+
+    .cat-card {
+        text-align: center;
+    }
+
+}
+
+/* Desktop Layout Corrections */
+
+@media (min-width: 992px) {
+
+    .home-hero .container,
+    .learn-more .container,
+    .events .container,
+    .site-footer .container {
+        max-width: 69%;
+    }
+
+    .home-hero {
+        min-height: 58vw;
+    }
+
+    .home-hero h1 {
+        font-size: 8.5vw;
+    }
+
+    .home-hero h2 {
+        font-size: 2.5vw;
+    }
+
+    .home-hero p {
+        max-width: 65%;
+    }
+
+    .feature-icon {
+        width: 13vw;
+        height: 13vw;
+    }
+
+    .learn-more {
+        padding-top: 5vw !important;
+        padding-bottom: 8vw !important;
+    }
+
+    .event-card {
+        max-width: 100%;
+    }
+
+    .events {
+        padding-top: 6vw !important;
+        padding-bottom: 9vw !important;
+    }
+
+    .site-footer {
+        padding-top: 2vw !important;
+        padding-bottom: 2vw !important;
+    }
+
+}
+
+
+/* About Page */
+
+.about-hero {
+    background-image: url("../images/about-hero-1920.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    color: #FCF0DF;
+}
+
+.about-hero h1 {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.about-hero p {
+    max-width: 300px;
+}
+
+.about-content {
+    max-width: 960px;
+}
+
+
+/* Our Story */
+
+.our-story {
+    background-color: #FCF0DF;
+    color: #60251F;
+}
+
+.story-image {
+    width: 100%;
+    height: auto;
+}
+
+.our-story .btn {
+    background-color: #60251F;
+    border-color: #60251F;
+    color: #FCF0DF;
+    font-weight: bold;
+}
+
+.our-story .btn:hover {
+    background-color: #AA8073;
+    border-color: #AA8073;
+}
+
+
+/* Ground Rules */
+
+.ground-rules {
+    background-color: #DCC1AC;
+    color: #60251F;
+}
+
+.rule-card {
+    background-color: #996565;
+    color: #FCF0DF;
+    border-radius: 15px;
+    height: 100%;
+}
+
+
+/* Frequently Asked Questions */
+
+.faq-section {
+    background-color: #FCF0DF;
+    color: #60251F;
+}
+
+.faq-section .accordion-item {
+    background-color: #DCC1AC;
+    color: #60251F;
+    border: none;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.faq-section .accordion-button {
+    background-color: #996565;
+    color: #FCF0DF;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+}
+
+.faq-section .accordion-button:not(.collapsed) {
+    background-color: #60251F;
+    color: #FCF0DF;
+}
+
+.faq-section .accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+.faq-section .accordion-body {
+    padding: 20px;
+}
+
+.faq-section .accordion-body a {
+    color: #60251F;
+    font-weight: bold;
+}
+
+
+/* About Page - Tablet */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .about-hero {
+        background-image: url("../images/about-hero-960.webp");
+        min-height: 300px;
+    }
+
+    .about-hero h1 {
+        font-size: 3.5rem;
+    }
+
+}
+
+
+/* About Page - Mobile */
+
+@media (max-width: 767px) {
+
+    .about-hero {
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ), url("../images/about-hero-480.webp");
+
+        min-height: 250px;
+    }
+
+    .about-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .our-story h2,
+    .ground-rules h2,
+    .faq-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .our-story {
+        text-align: center;
+    }
+
+    .rule-card {
+        text-align: center;
+    }
+
+}
